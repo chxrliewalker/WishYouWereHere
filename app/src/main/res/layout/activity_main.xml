@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#F8F0E3"
+    android:stretchColumns="*">
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <ImageView
+                android:id="@+id/ivFremantle"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/freotraino" />
+            <TextView
+                style="@style/LocationTitle"
+                android:id="@+id/tvFremantleName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <RatingBar
+                android:id="@+id/rbFremantle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:numStars="5"
+                android:isIndicator="true"
+                style="@style/Widget.AppCompat.RatingBar.Indicator" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <ImageView
+                android:id="@+id/ivCottesloe"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/cottbeach" />
+            <TextView
+                style="@style/LocationTitle"
+                android:id="@+id/tvCottesloeName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <RatingBar
+                android:id="@+id/rbCottesloe"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:numStars="5"
+                android:isIndicator="true"
+                style="@style/Widget.AppCompat.RatingBar.Indicator" />
+        </LinearLayout>
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <ImageView
+                android:id="@+id/ivOptusStadium"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/optusstadium" />
+            <TextView
+                style="@style/LocationTitle"
+                android:id="@+id/tvOptusStadiumName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <RatingBar
+                android:id="@+id/rbOptusStadium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:numStars="5"
+                android:isIndicator="true"
+                style="@style/Widget.AppCompat.RatingBar.Indicator" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <ImageView
+                android:id="@+id/ivRottnest"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/rotto" />
+            <TextView
+                style="@style/LocationTitle"
+                android:id="@+id/tvRottnestName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <RatingBar
+                android:id="@+id/rbRottnest"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:numStars="5"
+                android:isIndicator="true"
+                style="@style/Widget.AppCompat.RatingBar.Indicator" />
+        </LinearLayout>
+    </TableRow>
+
+</TableLayout>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Wish you were here!</string>
+
+    <string-array name="transportationOptions">
+        <item>Drove</item>
+        <item>Public Transport</item>
+        <item>Walked</item>
+        <item>Flew</item>
+    </string-array>
+</resources>
